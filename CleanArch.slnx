@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CleanArch.Core/CleanArch.Core.csproj" />
+  <Project Path="CleanArch.Data/CleanArch.Data.csproj" />
+  <Project Path="CleanArch.Infrastructure/CleanArch.Infrastructure.csproj" />
+  <Project Path="CleanArch.Service/CleanArch.Service.csproj" />
+  <Project Path="CleanArch/CleanArch.Api.csproj" />
+</Solution>
