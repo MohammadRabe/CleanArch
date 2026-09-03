@@ -1,10 +1,21 @@
 using CleanArch.Data.Entities;
+using CleanArch.Data.Entities.Identity;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
 namespace CleanArch.Infrastructure.Data;
 
-public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : DbContext(options)
+	public class ApplicationDbContext : IdentityDbContext<User, IdentityRole<int>, int>
 {
+    public ApplicationDbContext()
+    {
+        
+    }
+    public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options)
+    {
+    }
+    public DbSet<User> Users => Set<User>();
     public DbSet<Student> Students => Set<Student>();
 
     public DbSet<Subject> Subjects => Set<Subject>();
